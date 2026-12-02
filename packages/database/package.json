@@ -13,7 +13,7 @@
     "@repo/env": "workspace:*",
     "server-only": "^0.0.1",
     "undici": "^6.21.0",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
